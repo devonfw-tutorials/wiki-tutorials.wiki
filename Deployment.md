@@ -14,3 +14,5 @@ The deployment of new content into this repository and repositories next in the 
 6) Devonfw-guide triggers the new build of the devonfw website in the following repository - https://github.com/devonfw/devonfw.github.io
 
 7) After that the new tutorials or their newest version should be available for the devonfw website to display and interract.
+
+Note: alls the needed files to the github actions can be found in the github/worklow repository in every repository mentioned above.
