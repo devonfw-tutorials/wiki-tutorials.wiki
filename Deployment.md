@@ -7,7 +7,7 @@ The deployment of new content into this repository and repositories next in the 
 
 3) After compilation the renewed versions of the tutorials are being dispatched to this repository (wiki-tutorials). The deployment is very analog to what is happening in repository of katacoda-scenarios  (https://github.com/devonfw-tutorials/katacoda-scenarios), as the dispatch happens to both of these repositories.
 
-4)The new tutorials will be built and then will appear in the current repository.
+4) The new tutorials will be built and then will appear in the current repository.
 
 5) After the update-event will be dispatched to devonfw-guide (https://github.com/devonfw/devonfw-guide)
 
