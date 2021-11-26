@@ -1,1 +1,1 @@
-Welcome to the wiki-tutorials wiki!
+Welcome to the wiki documentation of the wiki-tutorials repository
